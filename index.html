@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kape Shop · Week 5 Web Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <img src="images/logo.svg" alt="Kape Shop logo" width="40" height="40">
+        <strong>Kape Shop</strong>
+        <nav>
+            <a href="#images">Images</a>
+            <a href="#video">Video</a>
+            <a href="#audio">Audio</a>
+            <a href="#embed">Embeds</a>
+            <a href="#checklist">Checklist</a>
+        </nav>
+    </header>
+
+
+<div class="hero">
+    <picture>
+        <source media="(max-width: 700px)" srcset="images/hero-small.jpg">
+        <img src="images/hero-large.jpg"
+             alt="A close-up of dark roasted coffee beans"
+             width="2880" height="1040">
+    </picture>
+
+    <div class="overlay">
+        <span class="tag">WEEK 5 · WEB MEDIA</span>
+        <h1>Freshly brewed, beautifully shown.</h1>
+        <p>Every image, video and sound on this page shows one way to add media.</p>
+    </div>
+</div>
+
+<main>
+    <section id="images">
+        <h2>Images</h2>
+<p>A collection of cozy moments, rich flavors, and the art of coffee.</p>
+        <div class="gallery">
+
+            <figure>
+                <img src="images/coffee-with-friends.jpg"
+                     alt="Friends clinking two lattes and an iced coffee over a table"
+                     width="350" height="220" loading="lazy">
+                <figcaption>Coffee with friends</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/cafe-latte.jpg"
+                     alt="Three lattes with heart and leaf latte art among potted plants"
+                     width="350" height="220" loading="lazy">
+                <figcaption>Café latte</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/pour-over.jpg"
+                     alt="Hot water poured from a kettle into a pour-over coffee filter"
+                     width="350" height="220" loading="lazy">
+                <figcaption>Pour-over</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/our-cafe.jpg"
+                     alt="A lit-up CAFE sign hanging inside a coffee shop"
+                     width="350" height="220" loading="lazy">
+                <figcaption>Our café</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/espresso-prep.jpg"
+                     alt="Two espresso portafilters, one with ground coffee and one with coffee beans"
+                     width="350" height="220" loading="lazy">
+                <figcaption>Espresso prep</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/study-corner.jpg"
+                     alt="White chairs and wooden tables inside a café full of plants"
+                     width="350" height="220" loading="lazy">
+                <figcaption>Study corner</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+<section id="video">
+    <h2>Video</h2>
+<p>Discover the beauty of coffee through videos with captions and a silent loop.</p>
+    <div class="video-grid">
+
+        <div class="video-card">
+            <h3>Video from a file</h3>
+
+            <video controls preload="metadata" width="640" height="360">
+                <source src="videos/coffee.mp4" type="video/mp4">
+                <track kind="captions"
+                       src="captions/coffee.vtt"
+                       srclang="en"
+                       label="English"
+                       default>
+                Sorry, your browser can't play this video.
+            </video>
+        </div>
+
+        <div class="video-card">
+            <h3>Background-style video</h3>
+
+           <video autoplay muted loop playsinline>
+    <source src="videos/coffee-loop.mp4" type="video/mp4">
+</video>
+
+            <p>Plays by itself, muted, on a loop.</p>
+        </div>
+
+    </div>
+    <details>
+    <summary>View the code</summary>
+    <pre><code>&lt;video controls&gt;...&lt;/video&gt;</code></pre>
+</details>
+</section>
+
+<section id="audio">
+    <h2>Audio</h2>
+
+    <audio controls preload="metadata">
+        <source src="audio/coffee-pouring.mp3" type="audio/mpeg">
+        Sorry, your browser can't play this audio.
+    </audio>
+
+    <p><strong>Transcript:</strong> The sound of coffee being poured into a cup.</p>
+</section>
+
+
+<section id="embed">
+    <h2>Embedded video (YouTube)</h2>
+
+    <div class="embed">
+        <iframe
+            src="https://www.youtube-nocookie.com/embed/Qeu3KmHGk_U"
+            title="Kape Shop featured video"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <details>
+        <summary>View the code</summary>
+        <pre><code>&lt;iframe&gt;...&lt;/iframe&gt;</code></pre>
+    </details>
+</section>
+
+
+
+</body>
+</html>
